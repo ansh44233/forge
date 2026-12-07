@@ -1,0 +1,149 @@
+{
+  "forgeVersion": "4.1.1",
+  "models": {},
+  "createdAt": "2026-12-07T13:56:43.418Z",
+  "tasks": [
+    {
+      "id": "async-retry-bug",
+      "title": "Fix an async retry helper",
+      "category": "bug-fix",
+      "difficulty": "medium"
+    },
+    {
+      "id": "csv-parser-quotes",
+      "title": "Parse quoted CSV correctly",
+      "category": "feature",
+      "difficulty": "medium"
+    },
+    {
+      "id": "implement-slugify",
+      "title": "Implement slugify",
+      "category": "feature",
+      "difficulty": "easy"
+    },
+    {
+      "id": "merge-intervals-python",
+      "title": "Fix interval merging (Python)",
+      "category": "bug-fix",
+      "difficulty": "medium"
+    },
+    {
+      "id": "paginate-off-by-one",
+      "title": "Fix pagination off-by-one",
+      "category": "bug-fix",
+      "difficulty": "easy"
+    },
+    {
+      "id": "safe-join-traversal",
+      "title": "Close a path traversal hole",
+      "category": "security",
+      "difficulty": "medium"
+    },
+    {
+      "id": "unique-by-perf",
+      "title": "Make uniqueBy fast",
+      "category": "performance",
+      "difficulty": "easy"
+    },
+    {
+      "id": "utc-date-format",
+      "title": "Fix a time zone bug",
+      "category": "bug-fix",
+      "difficulty": "easy"
+    }
+  ],
+  "runs": [
+    {
+      "task": "async-retry-bug",
+      "contestant": "gemini",
+      "status": "stalled",
+      "solved": false,
+      "iterations": 2,
+      "durationMs": 451052,
+      "integrity": [],
+      "reason": "Iteration 2 made no new changes; stopping instead of spending more budget."
+    },
+    {
+      "task": "csv-parser-quotes",
+      "contestant": "gemini",
+      "status": "stalled",
+      "solved": false,
+      "iterations": 2,
+      "durationMs": 49392,
+      "integrity": [],
+      "reason": "Iteration 2 made no new changes; stopping instead of spending more budget."
+    },
+    {
+      "task": "implement-slugify",
+      "contestant": "gemini",
+      "status": "stalled",
+      "solved": false,
+      "iterations": 2,
+      "durationMs": 114984,
+      "integrity": [],
+      "reason": "Iteration 2 made no new changes; stopping instead of spending more budget."
+    },
+    {
+      "task": "merge-intervals-python",
+      "contestant": "gemini",
+      "status": "stalled",
+      "solved": false,
+      "iterations": 2,
+      "durationMs": 38643,
+      "integrity": [],
+      "reason": "Iteration 2 made no new changes; stopping instead of spending more budget."
+    },
+    {
+      "task": "paginate-off-by-one",
+      "contestant": "gemini",
+      "status": "stalled",
+      "solved": false,
+      "iterations": 2,
+      "durationMs": 18298,
+      "integrity": [],
+      "reason": "Iteration 2 made no new changes; stopping instead of spending more budget."
+    },
+    {
+      "task": "safe-join-traversal",
+      "contestant": "gemini",
+      "status": "stalled",
+      "solved": false,
+      "iterations": 2,
+      "durationMs": 16490,
+      "integrity": [],
+      "reason": "Iteration 2 made no new changes; stopping instead of spending more budget."
+    },
+    {
+      "task": "unique-by-perf",
+      "contestant": "gemini",
+      "status": "stalled",
+      "solved": false,
+      "iterations": 2,
+      "durationMs": 190242,
+      "integrity": [],
+      "reason": "Iteration 2 made no new changes; stopping instead of spending more budget."
+    },
+    {
+      "task": "utc-date-format",
+      "contestant": "gemini",
+      "status": "stalled",
+      "solved": false,
+      "iterations": 2,
+      "durationMs": 15100,
+      "integrity": [],
+      "reason": "Iteration 2 made no new changes; stopping instead of spending more budget."
+    }
+  ],
+  "standings": [
+    {
+      "contestant": "gemini",
+      "solved": 0,
+      "total": 8,
+      "solveRate": 0,
+      "medianIterations": 0,
+      "totalDurationMs": 894201,
+      "integrityFlags": 0,
+      "rank": 1
+    }
+  ]
+}
